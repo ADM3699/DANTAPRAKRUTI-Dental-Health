@@ -1,0 +1,6 @@
+{
+  "name": "DANTAPRAKRUTI",
+  "description": "Ayurvedic Dental Research platform for comparative gingival health assessment between Timur datun and toothbrush users across Prakriti profiles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
